@@ -1,0 +1,1 @@
+udevadm monitor --environment kernel
